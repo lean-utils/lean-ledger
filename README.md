@@ -74,7 +74,7 @@ files, so that no proof is hidden from the scan.
 ## Toolchain
 
 One printer per commit of this repository, for its `lean-toolchain`
-(`leanprover/lean4-nightly:nightly-2026-10-25`). The printer uses Lean's
+(`leanprover/lean4:nightly-2026-11-19`). The printer uses Lean's
 meta API, which changes between toolchains: a consumer pins a commit whose
 toolchain is its own, and a toolchain bump here is a new commit consumers
 move to with theirs.
