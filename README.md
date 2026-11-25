@@ -19,7 +19,7 @@ see) are in `Ledger/Verdict.lean`'s module doc.
 
 ## Using it
 
-    require «lean-ledger» from git "https://github.com/rofrol/lean-ledger" @ "<commit>"
+    require «lean-ledger» from git "https://github.com/lean-utils/lean-ledger" @ "<commit>"
 
     -- the project's own program and its `lake test`
     def config : Ledger.Config :=
