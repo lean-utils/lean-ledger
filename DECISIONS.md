@@ -1,5 +1,17 @@
 # Decisions
 
+## Licence
+
+- 2026-11-24, the whole repository: use the licence the Lean project uses,
+  the Apache License 2.0 (Lean 4's own `LICENSE`, shipped with the
+  toolchain as `~/.elan/toolchains/<toolchain>/LICENSE`), instead of the
+  MIT licence the first commit b4b8a19 put in; this supersedes that
+  choice. The owner is the only author in this repository's history, so he
+  may relicense; this repository was never published under MIT. `LICENSE`
+  holds the licence's full text
+  (https://www.apache.org/licenses/LICENSE-2.0.txt) with the appendix's
+  copyright line filled in as "Copyright 2026 Roman Frołow".
+
 ## The repository (2026-11-15)
 
 The owner approved taking rr2's guarantee ledger checker into a project of

@@ -83,3 +83,7 @@ move to with theirs.
 
 `lake build` and `lake test` (the pure rules, the printer on probe modules,
 and the check, `update` and `extension` on throwaway Lake packages).
+
+## Licence
+
+Apache License 2.0.
